@@ -16,13 +16,16 @@ This profile makes Liminalcore playable in VR: stereo 3D, full head tracking, wa
 
 ## Install
 
-1. Download UEVR.zip from the link above and extract it to any folder.
-2. Open File Explorer, type %APPDATA% in the address bar and press Enter. Open the UnrealVRMod folder there (create it if it doesn't exist).
-3. Copy the Liminalcore-Win64-Shipping folder from this zip into the UnrealVRMod folder. If a Liminalcore-Win64-Shipping folder is already there, rename or delete it first.
-4. Check that this file exists: %APPDATA%\UnrealVRMod\Liminalcore-Win64-Shipping\config.txt
+With the UEVR Easy Injector: click Liminalcore, Search Profile Online, then you'll see my profile by Lowtide. Press Install, then go to step 4.
+
+Or by hand, with the folder from this zip:
+
+1. Open File Explorer, type %APPDATA% in the address bar and press Enter. Open the UnrealVRMod folder there (create it if it doesn't exist).
+2. Copy the Liminalcore-Win64-Shipping folder from this zip into the UnrealVRMod folder. If a Liminalcore-Win64-Shipping folder is already there, rename or delete it first.
+3. Check that this file exists: %APPDATA%\UnrealVRMod\Liminalcore-Win64-Shipping\config.txt
    It must not end up one folder deeper (Liminalcore-Win64-Shipping\Liminalcore-Win64-Shipping\config.txt).
-5. Connect your headset (Quest: start Quest Link), then start the game.
-6. Run UEVRInjector.exe, pick Liminalcore-Win64-Shipping in the process list, choose OpenXR and click Inject.
+4. Connect your headset (Quest: start Quest Link), then start the game.
+5. Inject with the UEVR Easy Injector, using praydog's UEVR and OpenXR.
 
 To remove the profile, delete the Liminalcore-Win64-Shipping folder from %APPDATA%\UnrealVRMod.
 
